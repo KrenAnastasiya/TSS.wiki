@@ -1,6 +1,6 @@
 
-* * 1. when you open an image in the gallery, cross to close is not visible, and you can close the gallery itself by simply clicking on the picture itself
-* * 2.not always appears back to top
+* 1. when you open an image in the gallery, cross to close is not visible, and you can close the gallery itself by simply clicking on the picture itself
+*  2.not always appears back to top
 * 3. Spender->Kontakt (There are areas that you can not move the map)
 * 4. all photos not round
 * 5.tierbesitzer->agnebote (on the first three pictures hover not working)
